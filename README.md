@@ -4,7 +4,7 @@
 
 A JavaScript exercise that pairs a quotation with its author and any available source information.
 
-[![Random Quote Generator homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/random-quote-generator.jpg)](https://keoramets.github.io/random-quote-generator/)
+[![Random Quote Generator homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/random-quote-generator.jpg)](https://keoramets.github.io/random-quote-generator/)
 
 ## Try it
 
